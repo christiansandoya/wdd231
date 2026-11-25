@@ -108,4 +108,11 @@
         grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
         gap: 1.5rem;
     }
+
+    .join-layout {
+        display: grid;
+        grid-template-columns: 1.35fr 1fr;
+        align-items: start;
+        gap: 1.75rem;
+    }
 }

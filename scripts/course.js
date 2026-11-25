@@ -79,6 +79,7 @@ const courses = [
 ]
 
 const courseListContainer = document.querySelector('#course-list');
+const courseDetails = document.querySelector('#course-details');
 
 const filterContainer = document.createElement('div');
 filterContainer.classList.add('course-filters');
@@ -89,6 +90,29 @@ filterContainer.innerHTML = `
 `;
 courseListContainer.parentNode.insertBefore(filterContainer, courseListContainer);
 
+function displayCourseDetails(course) {
+    courseDetails.innerHTML = `
+        <button id="closeModal" aria-label="Close">❌</button>
+        <h2>${course.subject} ${course.number}</h2>
+        <h3>${course.title}</h3>
+        <p><strong>Credits</strong>: ${course.credits}</p>
+        <p><strong>Certificate</strong>: ${course.certificate}</p>
+        <p>${course.description}</p>
+        <p><strong>Technologies</strong>: ${course.technology.join(', ')}</p>
+    `;
+    courseDetails.showModal();
+
+    courseDetails.querySelector('#closeModal').addEventListener('click', () => {
+        courseDetails.close();
+    });
+}
+
+courseDetails.addEventListener('click', (event) => {
+    if (event.target === courseDetails) {
+        courseDetails.close();
+    }
+});
+
 function displayCourses(filteredCourses) {
     courseListContainer.innerHTML = '';
 
@@ -96,7 +120,8 @@ function displayCourses(filteredCourses) {
     gridDiv.classList.add('courses-grid');
 
     filteredCourses.forEach(course => {
-        const courseCard = document.createElement('div');
+        const courseCard = document.createElement('button');
+        courseCard.type = 'button';
         courseCard.classList.add('course-card');
         
         if (course.completed) {
@@ -109,6 +134,11 @@ function displayCourses(filteredCourses) {
             <h3>${course.subject} ${course.number}</h3>
             <p>${course.title} (${course.credits} credits)</p>
         `;
+
+        courseCard.addEventListener('click', () => {
+            displayCourseDetails(course);
+        });
+
         gridDiv.appendChild(courseCard);
     });
 
