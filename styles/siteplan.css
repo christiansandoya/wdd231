@@ -22,11 +22,16 @@ body {
 }
 
 h1,
-h2,
-.site-title {
+h2 {
   font-family: var(--font-heading);
   line-height: 1.25;
   margin-top: 0;
+}
+
+.site-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0;
 }
 
 h2 {
