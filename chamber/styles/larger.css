@@ -116,3 +116,35 @@
         gap: 1.75rem;
     }
 }
+
+/* Discover Page: Medium screens (641px - 1024px) */
+@media (min-width: 641px) {
+    #discover-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        grid-template-areas:
+            "card1 card2"
+            "card3 card2"
+            "card4 card5"
+            "card6 card5"
+            "card7 card8";
+    }
+}
+
+/* Discover Page: Large screens (1025px and up) */
+@media (min-width: 1025px) {
+    #discover-cards {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+        grid-template-areas:
+            "card1 card2 card3"
+            "card1 card4 card5"
+            "card6 card7 card5"
+            "card6 card8 card8";
+    }
+
+    /* Evita que una tarjeta expandida en 2 columnas estire la foto de 300px hasta perder nitidez */
+    .discover-card img {
+        max-width: 300px;
+    }
+}
