@@ -122,6 +122,7 @@
     #discover-cards {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.5rem;
+        min-height: 750px;
         grid-template-areas:
             "card1 card2"
             "card3 card2"
@@ -136,6 +137,7 @@
     #discover-cards {
         grid-template-columns: repeat(3, 1fr);
         gap: 1.5rem;
+        min-height: 600px;
         grid-template-areas:
             "card1 card2 card3"
             "card1 card4 card5"
@@ -143,7 +145,6 @@
             "card6 card8 card8";
     }
 
-    /* Evita que una tarjeta expandida en 2 columnas estire la foto de 300px hasta perder nitidez */
     .discover-card img {
         max-width: 300px;
     }
