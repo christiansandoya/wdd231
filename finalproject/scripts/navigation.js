@@ -8,15 +8,15 @@ export function initNavigation() {
         menuButton.setAttribute("aria-controls", "navigation");
 
         menuButton.addEventListener("click", () => {
-            const isOpen = nav.classList.toggle("open");
-            menuButton.classList.toggle("open", isOpen);
+            const isOpen = nav.classList.toggle("navigation-expanded");
+            menuButton.classList.toggle("navigation-expanded", isOpen);
             menuButton.setAttribute("aria-expanded", String(isOpen));
         });
 
         document.addEventListener("keydown", (event) => {
-            if (event.key === "Escape" && nav.classList.contains("open")) {
-                nav.classList.remove("open");
-                menuButton.classList.remove("open");
+            if (event.key === "Escape" && nav.classList.contains("navigation-expanded")) {
+                nav.classList.remove("navigation-expanded");
+                menuButton.classList.remove("navigation-expanded");
                 menuButton.setAttribute("aria-expanded", "false");
                 menuButton.focus();
             }
@@ -37,7 +37,7 @@ function markCurrentPageLink() {
     navLinks.forEach((link) => {
         const href = link.getAttribute("href");
         const isActive = href === currentPage;
-        link.classList.toggle("active", isActive);
+        link.classList.toggle("current-page", isActive);
 
         if (isActive) {
             link.setAttribute("aria-current", "page");

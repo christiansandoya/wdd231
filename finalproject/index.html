@@ -39,7 +39,7 @@
         <button id="menu-button" type="button" aria-label="Navigation Menu"></button>
         <nav id="navigation">
             <ul>
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html" class="current-page">Home</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="contact.html">Contact Us</a></li>
             </ul>
@@ -56,8 +56,8 @@
                     with structured digital environments, custom workflow tools, and dependable websites.
                 </p>
                 <div class="hero-actions">
-                    <a href="services.html" class="btn btn-primary">Explore Services</a>
-                    <a href="contact.html" class="btn btn-secondary">Request a Consultation</a>
+                    <a href="services.html" class="primary-action">Explore Services</a>
+                    <a href="contact.html" class="secondary-action">Request a Consultation</a>
                 </div>
             </div>
             <div class="hero-media">
@@ -112,7 +112,7 @@
                 <h2 id="featured-heading">Featured Solutions</h2>
                 <p>Select any solution to inspect deliverables, timeline, and starting scope.</p>
             </div>
-            <div id="featured-list" class="cards-grid" role="region" aria-live="polite">
+            <div id="featured-list" class="catalog-grid" role="region" aria-live="polite">
                 <!-- Dynamically rendered from data/solutions.json -->
             </div>
         </section>
@@ -158,12 +158,12 @@
 
         <!-- Accessible Solution Details Modal -->
         <dialog id="solution-modal" aria-labelledby="modal-title">
-            <div class="modal-content">
-                <button type="button" id="close-modal" class="modal-close" aria-label="Close modal">✕</button>
-                <p id="modal-category" class="modal-category"></p>
+            <div class="dialog-panel">
+                <button type="button" id="close-modal" class="dialog-dismiss" aria-label="Close modal">✕</button>
+                <p id="modal-category" class="dialog-category"></p>
                 <h2 id="modal-title"></h2>
                 <p id="modal-summary"></p>
-                <dl class="modal-specs">
+                <dl class="dialog-specifications">
                     <div>
                         <dt>Ideal For</dt>
                         <dd id="modal-ideal"></dd>
@@ -177,8 +177,8 @@
                         <dd id="modal-deliverables"></dd>
                     </div>
                 </dl>
-                <div class="modal-actions">
-                    <a href="contact.html" class="btn btn-primary">Request This Solution</a>
+                <div class="dialog-actions">
+                    <a href="contact.html" class="primary-action">Request This Solution</a>
                 </div>
             </div>
         </dialog>

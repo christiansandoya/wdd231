@@ -52,14 +52,14 @@
         color: #f1f5f9;
     }
 
-    .hero .btn-secondary {
+    .hero .secondary-action {
         background-color: rgba(255, 255, 255, 0.94);
         color: var(--text-main);
         border-color: var(--primary);
     }
 
-    .hero .btn-secondary:hover,
-    .hero .btn-secondary:focus-visible {
+    .hero .secondary-action:hover,
+    .hero .secondary-action:focus-visible {
         background-color: var(--primary);
         color: var(--text-on-dark);
     }
@@ -70,7 +70,7 @@
         gap: 1.35rem;
     }
 
-    .cards-grid {
+    .catalog-grid {
         grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
         gap: 1.35rem;
     }

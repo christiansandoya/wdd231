@@ -1,6 +1,6 @@
 /* Virtualia Digital Solutions - Services Page Styles */
 
-.visually-hidden {
+.screen-reader-label {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -34,7 +34,7 @@
     align-items: center;
 }
 
-.filter-btn {
+.catalog-filter {
     padding: 0.55rem 0.95rem;
     font-size: 0.85rem;
 }
@@ -52,13 +52,13 @@
     margin-bottom: 2.5rem;
 }
 
-.cards-grid {
+.catalog-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.15rem;
 }
 
-.solution-card {
+.solution-entry {
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
     border-top: 4px solid var(--primary);
@@ -71,23 +71,23 @@
     transition: transform var(--transition), border-color var(--transition);
 }
 
-.solution-card:hover,
-.solution-card:focus-within {
+.solution-entry:hover,
+.solution-entry:focus-within {
     transform: translateY(-2px);
     border-top-color: var(--accent);
 }
 
-.solution-card h3 {
+.solution-entry h3 {
     font-size: 1.15rem;
     margin-bottom: 0.4rem;
 }
 
-.solution-card p {
+.solution-entry p {
     margin: 0;
     color: var(--text-muted);
 }
 
-.card-meta {
+.solution-specs {
     list-style: none;
     margin: 0.65rem 0 0;
     padding: 0.7rem 0 0;
@@ -98,11 +98,11 @@
     color: var(--text-main);
 }
 
-.card-meta li strong {
+.solution-specs li strong {
     color: var(--text-main);
 }
 
-.card-actions {
+.solution-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 0.65rem;
@@ -110,7 +110,7 @@
     padding-top: 0.35rem;
 }
 
-.empty-state {
+.catalog-empty {
     grid-column: 1 / -1;
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
@@ -139,12 +139,12 @@ dialog#solution-modal::backdrop {
     background-color: rgba(15, 23, 42, 0.65);
 }
 
-.modal-content {
+.dialog-panel {
     padding: 1.4rem;
     position: relative;
 }
 
-.modal-close {
+.dialog-dismiss {
     position: absolute;
     top: 0.9rem;
     right: 0.9rem;
@@ -158,14 +158,14 @@ dialog#solution-modal::backdrop {
     cursor: pointer;
 }
 
-.modal-close:hover,
-.modal-close:focus-visible {
+.dialog-dismiss:hover,
+.dialog-dismiss:focus-visible {
     background-color: var(--accent);
     border-color: var(--accent);
     color: var(--text-main);
 }
 
-.modal-category {
+.dialog-category {
     font-size: 0.8rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -174,33 +174,33 @@ dialog#solution-modal::backdrop {
     margin: 0 2.75rem 0.35rem 0;
 }
 
-.modal-specs {
+.dialog-specifications {
     margin: 1rem 0;
     display: grid;
     gap: 0.75rem;
 }
 
-.modal-specs div {
+.dialog-specifications div {
     background-color: var(--bg-surface);
     padding: 0.75rem 0.9rem;
     border-radius: 8px;
     border-left: 3px solid var(--primary);
 }
 
-.modal-specs dt {
+.dialog-specifications dt {
     font-family: var(--font-heading);
     font-size: 0.82rem;
     font-weight: 700;
     color: var(--text-main);
 }
 
-.modal-specs dd {
+.dialog-specifications dd {
     margin: 0.2rem 0 0;
     color: var(--text-muted);
     font-size: 0.92rem;
 }
 
-.modal-actions {
+.dialog-actions {
     margin-top: 1.15rem;
     display: flex;
     justify-content: flex-end;
@@ -223,12 +223,12 @@ dialog#solution-modal::backdrop {
         text-align: right;
     }
 
-    .cards-grid {
+    .catalog-grid {
         grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
         gap: 1.35rem;
     }
 
-    .solution-card {
+    .solution-entry {
         padding: 1.35rem;
     }
 }

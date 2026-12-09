@@ -40,7 +40,7 @@
         <nav id="navigation">
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="services.html" class="current-page">Services</a></li>
                 <li><a href="contact.html">Contact Us</a></li>
             </ul>
         </nav>
@@ -55,30 +55,30 @@
 
             <div class="catalog-toolbar" role="region" aria-label="Filter solutions">
                 <div class="filter-group" role="group" aria-label="Category filters">
-                    <button type="button" class="btn btn-primary filter-btn active" data-filter="all" aria-pressed="true">All Solutions</button>
-                    <button type="button" class="btn btn-secondary filter-btn" data-filter="Digital Environment Consulting" aria-pressed="false">Digital Environment Consulting</button>
-                    <button type="button" class="btn btn-secondary filter-btn" data-filter="Custom Workflow Systems" aria-pressed="false">Custom Workflow Systems</button>
-                    <button type="button" class="btn btn-secondary filter-btn" data-filter="Website Creation & Maintenance" aria-pressed="false">Website Creation & Maintenance</button>
-                    <button type="button" class="btn btn-secondary filter-btn" data-filter="saved" aria-pressed="false">Saved (<span id="saved-count">0</span>)</button>
+                    <button type="button" class="primary-action catalog-filter current-filter" data-filter="all" aria-pressed="true">All Solutions</button>
+                    <button type="button" class="secondary-action catalog-filter" data-filter="Digital Environment Consulting" aria-pressed="false">Digital Environment Consulting</button>
+                    <button type="button" class="secondary-action catalog-filter" data-filter="Custom Workflow Systems" aria-pressed="false">Custom Workflow Systems</button>
+                    <button type="button" class="secondary-action catalog-filter" data-filter="Website Creation & Maintenance" aria-pressed="false">Website Creation & Maintenance</button>
+                    <button type="button" class="secondary-action catalog-filter" data-filter="saved" aria-pressed="false">Saved (<span id="saved-count">0</span>)</button>
                 </div>
                 <p id="catalog-status" class="catalog-status" aria-live="polite">Showing all solutions.</p>
             </div>
         </section>
 
         <section class="catalog-grid-section" aria-labelledby="solutions-list-heading">
-            <h2 id="solutions-list-heading" class="visually-hidden">Available Solutions</h2>
-            <div id="solutions-list" class="cards-grid" role="region" aria-live="polite">
+            <h2 id="solutions-list-heading" class="screen-reader-label">Available Solutions</h2>
+            <div id="solutions-list" class="catalog-grid" role="region" aria-live="polite">
                 <!-- Dynamically rendered from data/solutions.json -->
             </div>
         </section>
 
         <dialog id="solution-modal" aria-labelledby="modal-title">
-            <div class="modal-content">
-                <button type="button" id="close-modal" class="modal-close" aria-label="Close modal">✕</button>
-                <p id="modal-category" class="modal-category"></p>
+            <div class="dialog-panel">
+                <button type="button" id="close-modal" class="dialog-dismiss" aria-label="Close modal">✕</button>
+                <p id="modal-category" class="dialog-category"></p>
                 <h2 id="modal-title"></h2>
                 <p id="modal-summary"></p>
-                <dl class="modal-specs">
+                <dl class="dialog-specifications">
                     <div>
                         <dt>Ideal For</dt>
                         <dd id="modal-ideal"></dd>
@@ -96,8 +96,8 @@
                         <dd id="modal-deliverables"></dd>
                     </div>
                 </dl>
-                <div class="modal-actions">
-                    <a href="contact.html" class="btn btn-primary">Request This Solution</a>
+                <div class="dialog-actions">
+                    <a href="contact.html" class="primary-action">Request This Solution</a>
                 </div>
             </div>
         </dialog>

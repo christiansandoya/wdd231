@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 });
 
 function initCatalogView(container, solutions, modalController) {
-    const filterButtons = document.querySelectorAll(".filter-btn");
+    const filterButtons = document.querySelectorAll(".catalog-filter");
     const statusEl = document.querySelector("#catalog-status");
     const savedCountEl = document.querySelector("#saved-count");
     let currentFilter = "all";
@@ -79,9 +79,9 @@ function initCatalogView(container, solutions, modalController) {
         btn.addEventListener("click", () => {
             filterButtons.forEach((b) => {
                 const isSelected = b === btn;
-                b.classList.toggle("active", isSelected);
-                b.classList.toggle("btn-primary", isSelected);
-                b.classList.toggle("btn-secondary", !isSelected);
+                b.classList.toggle("current-filter", isSelected);
+                b.classList.toggle("primary-action", isSelected);
+                b.classList.toggle("secondary-action", !isSelected);
                 b.setAttribute("aria-pressed", String(isSelected));
             });
             applyFilter(btn.dataset.filter);

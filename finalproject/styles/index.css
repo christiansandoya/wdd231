@@ -30,8 +30,8 @@
     margin-bottom: 0.75rem;
 }
 
-.btn-secondary:hover,
-.btn-secondary:focus-visible {
+.secondary-action:hover,
+.secondary-action:focus-visible {
     background-color: var(--primary);
     color: var(--text-on-dark);
 }
@@ -115,14 +115,14 @@
 
 /* Pillars & Solution Cards */
 .pillars-grid,
-.cards-grid {
+.catalog-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.1rem;
 }
 
 .pillar-card,
-.solution-card {
+.solution-entry {
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
     border-top: 4px solid var(--primary);
@@ -135,18 +135,18 @@
 }
 
 .pillar-card h3,
-.solution-card h3 {
+.solution-entry h3 {
     font-size: 1.15rem;
     margin-bottom: 0.35rem;
 }
 
 .pillar-card p,
-.solution-card p {
+.solution-entry p {
     margin: 0;
     color: var(--text-muted);
 }
 
-.card-badge {
+.solution-badge {
     align-self: flex-start;
     font-size: 0.78rem;
     font-weight: 700;
@@ -158,7 +158,7 @@
     border-radius: 6px;
 }
 
-.card-meta {
+.solution-specs {
     list-style: none;
     margin: 0.25rem 0 0;
     padding: 0.65rem 0 0;
@@ -167,24 +167,24 @@
     color: var(--text-main);
 }
 
-.card-meta li {
+.solution-specs li {
     margin-bottom: 0.25rem;
 }
 
-.card-actions {
+.solution-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 0.6rem;
     margin-top: 0.5rem;
 }
 
-.text-link {
+.advisor-link {
     font-weight: 600;
     text-decoration: none;
 }
 
-.text-link:hover,
-.text-link:focus-visible {
+.advisor-link:hover,
+.advisor-link:focus-visible {
     text-decoration: underline;
 }
 
@@ -231,12 +231,12 @@ dialog#solution-modal::backdrop {
     background-color: rgba(15, 23, 42, 0.65);
 }
 
-.modal-content {
+.dialog-panel {
     padding: 1.35rem;
     position: relative;
 }
 
-.modal-close {
+.dialog-dismiss {
     position: absolute;
     top: 0.85rem;
     right: 0.85rem;
@@ -250,13 +250,13 @@ dialog#solution-modal::backdrop {
     cursor: pointer;
 }
 
-.modal-close:hover,
-.modal-close:focus-visible {
+.dialog-dismiss:hover,
+.dialog-dismiss:focus-visible {
     background-color: var(--accent);
     border-color: var(--accent);
 }
 
-.modal-category {
+.dialog-category {
     font-size: 0.8rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -264,33 +264,33 @@ dialog#solution-modal::backdrop {
     margin: 0 2.5rem 0.35rem 0;
 }
 
-.modal-specs {
+.dialog-specifications {
     margin: 1rem 0;
     display: grid;
     gap: 0.75rem;
 }
 
-.modal-specs div {
+.dialog-specifications div {
     background-color: var(--bg-surface);
     padding: 0.7rem 0.85rem;
     border-radius: 8px;
     border-left: 3px solid var(--primary);
 }
 
-.modal-specs dt {
+.dialog-specifications dt {
     font-family: var(--font-heading);
     font-size: 0.82rem;
     font-weight: 700;
     color: var(--text-main);
 }
 
-.modal-specs dd {
+.dialog-specifications dd {
     margin: 0.2rem 0 0;
     color: var(--text-muted);
     font-size: 0.92rem;
 }
 
-.modal-actions {
+.dialog-actions {
     margin-top: 1.1rem;
     display: flex;
     justify-content: flex-end;
@@ -350,14 +350,14 @@ dialog#solution-modal::backdrop {
         color: #f1f5f9;
     }
 
-    .hero .btn-secondary {
+    .hero .secondary-action {
         background-color: rgba(255, 255, 255, 0.94);
         color: var(--text-main);
         border-color: var(--primary);
     }
 
-    .hero .btn-secondary:hover,
-    .hero .btn-secondary:focus-visible {
+    .hero .secondary-action:hover,
+    .hero .secondary-action:focus-visible {
         background-color: var(--primary);
         color: var(--text-on-dark);
     }
@@ -368,7 +368,7 @@ dialog#solution-modal::backdrop {
         gap: 1.35rem;
     }
 
-    .cards-grid {
+    .catalog-grid {
         grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
         gap: 1.35rem;
     }

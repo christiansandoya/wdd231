@@ -27,7 +27,7 @@ export function renderSolutionCards(container, items, options = {}) {
     const listToRender = typeof limit === "number" ? items.slice(0, limit) : items;
 
     if (!listToRender.length) {
-        container.innerHTML = `<p class="empty-state">No solutions match this view right now. Try another filter or contact an advisor.</p>`;
+        container.innerHTML = `<p class="catalog-empty">No solutions match this view right now. Try another filter or contact an advisor.</p>`;
         return;
     }
 
@@ -39,11 +39,11 @@ export function renderSolutionCards(container, items, options = {}) {
                 : String(item.deliverables || "");
 
             return `
-                <article class="solution-card" data-id="${item.id}">
+                <article class="solution-entry" data-id="${item.id}">
                     <div>
                         <h3>${item.name}</h3>
                         <p>${item.summary}</p>
-                        <ul class="card-meta">
+                        <ul class="solution-specs">
                             <li><strong>Category:</strong> ${item.category}</li>
                             <li><strong>Ideal For:</strong> ${item.idealFor}</li>
                             <li><strong>Timeline:</strong> ${item.timeline}</li>
@@ -51,9 +51,9 @@ export function renderSolutionCards(container, items, options = {}) {
                             <li><strong>Key Deliverables:</strong> ${deliverablesPreview}</li>
                         </ul>
                     </div>
-                    <div class="card-actions">
-                        <button type="button" class="btn btn-secondary btn-details" data-id="${item.id}">View Details</button>
-                        <button type="button" class="btn btn-primary btn-save" data-id="${item.id}" aria-pressed="${isSaved}">
+                    <div class="solution-actions">
+                        <button type="button" class="secondary-action solution-details" data-id="${item.id}">View Details</button>
+                        <button type="button" class="primary-action solution-save" data-id="${item.id}" aria-pressed="${isSaved}">
                             ${isSaved ? "Saved" : "Save"}
                         </button>
                     </div>
@@ -62,7 +62,7 @@ export function renderSolutionCards(container, items, options = {}) {
         })
         .join("");
 
-    container.querySelectorAll(".btn-details").forEach((btn) => {
+    container.querySelectorAll(".solution-details").forEach((btn) => {
         btn.addEventListener("click", () => {
             const found = items.find((entry) => String(entry.id) === btn.dataset.id);
             if (found && typeof onSelect === "function") {
@@ -71,7 +71,7 @@ export function renderSolutionCards(container, items, options = {}) {
         });
     });
 
-    container.querySelectorAll(".btn-save").forEach((btn) => {
+    container.querySelectorAll(".solution-save").forEach((btn) => {
         btn.addEventListener("click", () => {
             const updated = toggleSavedSolutionId(btn.dataset.id);
             const nowSaved = updated.includes(btn.dataset.id);
@@ -97,7 +97,7 @@ export function initSolutionModal(modalElement) {
     const timelineEl = modalElement.querySelector("#modal-timeline");
     const priceEl = modalElement.querySelector("#modal-price");
     const deliverablesEl = modalElement.querySelector("#modal-deliverables");
-    const requestLink = modalElement.querySelector(".modal-actions a");
+    const requestLink = modalElement.querySelector(".dialog-actions a");
 
     if (closeButton) {
         closeButton.addEventListener("click", () => modalElement.close());
