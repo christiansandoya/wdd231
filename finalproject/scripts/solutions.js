@@ -41,7 +41,7 @@ export function renderSolutionCards(container, items, options = {}) {
             return `
                 <article class="solution-entry" data-id="${item.id}">
                     <div>
-                        <h3>${item.name}</h3>
+                        <h2>${item.name}</h2>
                         <p>${item.summary}</p>
                         <ul class="solution-specs">
                             <li><strong>Category:</strong> ${item.category}</li>

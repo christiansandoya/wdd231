@@ -57,12 +57,12 @@
     gap: 1.25rem;
 }
 
-.hero h2,
-.hero-callout h3 {
+.hero h1,
+.hero-callout h2 {
     color: var(--text-on-dark);
 }
 
-.hero h2 {
+.hero h1 {
     font-size: 1.7rem;
     margin-bottom: 0.75rem;
 }
@@ -98,7 +98,7 @@
     padding: 0.9rem 1rem;
 }
 
-.hero-callout h3 {
+.hero-callout h2 {
     font-size: 1rem;
     margin-bottom: 0.5rem;
 }
