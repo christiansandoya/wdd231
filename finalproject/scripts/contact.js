@@ -32,25 +32,15 @@ function renderSearchParams(container) {
         { key: "message", label: "Project Details" }
     ];
 
-    const entries = fields.map((field) => {
+    fields.forEach((field) => {
         const rawValue = params.get(field.key);
         const value = rawValue && rawValue.trim() ? rawValue.trim() : "Not provided";
-        return `
-            <div>
-                <dt>${field.label}</dt>
-                <dd>${escapeHtml(value)}</dd>
-            </div>
-        `;
+        const row = document.createElement("div");
+        const label = document.createElement("dt");
+        const detail = document.createElement("dd");
+        label.textContent = field.label;
+        detail.textContent = value;
+        row.append(label, detail);
+        container.append(row);
     });
-
-    container.innerHTML = entries.join("");
-}
-
-function escapeHtml(text) {
-    return text
-        .replaceAll("&", "&")
-        .replaceAll("<", "<")
-        .replaceAll(">", ">")
-        .replaceAll('"', '"')
-        .replaceAll("'", "'");
 }
