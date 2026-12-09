@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Virtualia Digital Solutions</title>
+    <meta name="description" content="Virtualia Digital Solutions helps emerging businesses organize digital environments, build custom workflow systems, and launch and maintain reliable websites.">
+    <meta name="author" content="Christian Sandoya">
+
+    <!-- Scripts -->
+    <script type="module" src="scripts/main.js"></script>
+
+    <!-- Meta tags for social media-->
+    <meta property="og:title" content="Home | Virtualia Digital Solutions">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Digital environment consulting, custom workflow systems, and website creation and maintenance for growing businesses.">
+    <meta property="og:image" content="https://christiansandoya.github.io/wdd231/finalproject/images/hero.png">
+    <meta property="og:url" content="https://christiansandoya.github.io/wdd231/finalproject/index.html">
+
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+
+    <!--CSS-->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/index.css">
+
+    <!--Favicon-->
+    <link rel="icon" href="images/virtualia.ico">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="images/virtualia-logo.webp" alt="Virtualia Logo" class="logo">
+            <h1>Virtualia Digital Solutions</h1>
+        </div>
+        <button id="menu-button" type="button" aria-label="Navigation Menu"></button>
+        <nav id="navigation">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-content">
+                <p class="eyebrow">Digital Consulting & Web Engineering</p>
+                <h2 id="hero-heading">Organized Digital Systems for Growing Businesses</h2>
+                <p class="hero-lead">
+                    Virtualia Digital Solutions helps emerging companies replace scattered manual workflows
+                    with structured digital environments, custom workflow tools, and dependable websites.
+                </p>
+                <div class="hero-actions">
+                    <a href="services.html" class="btn btn-primary">Explore Services</a>
+                    <a href="contact.html" class="btn btn-secondary">Request a Consultation</a>
+                </div>
+            </div>
+            <div class="hero-media">
+                <aside class="hero-callout" aria-label="Core focus summary">
+                    <h3>What We Deliver</h3>
+                    <ul>
+                        <li>Structured digital workspaces</li>
+                        <li>Tailored workflow systems</li>
+                        <li>Reliable web launch & care</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Core Services Overview -->
+        <section class="pillars" aria-labelledby="pillars-heading">
+            <div class="section-header">
+                <h2 id="pillars-heading">How Virtualia Supports Your Business</h2>
+                <p>Practical solutions designed to bring clarity, consistency, and momentum to daily operations.</p>
+            </div>
+            <div class="pillars-grid">
+                <article class="pillar-card">
+                    <h3>Digital Environment Consulting</h3>
+                    <p>
+                        Audit fragmented tools and spreadsheets, establish clear file and communication structures,
+                        and guide your team through a smooth digital transition.
+                    </p>
+                    <a href="services.html" class="text-link">View consulting solutions →</a>
+                </article>
+                <article class="pillar-card">
+                    <h3>Custom Workflow Systems</h3>
+                    <p>
+                        Build tailored internal processes, tracking structures, and operational tools matched to
+                        how your business actually works rather than forcing rigid workarounds.
+                    </p>
+                    <a href="services.html" class="text-link">Explore workflow systems →</a>
+                </article>
+                <article class="pillar-card">
+                    <h3>Website Creation & Maintenance</h3>
+                    <p>
+                        Launch fast, accessible, mobile-first websites and keep them updated, secure, and
+                        performing reliably as your business evolves.
+                    </p>
+                    <a href="services.html" class="text-link">See web & care plans →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Highlighted Solutions (Populated via ES Module + JSON) -->
+        <section class="featured-solutions" aria-labelledby="featured-heading">
+            <div class="section-header">
+                <h2 id="featured-heading">Featured Solutions</h2>
+                <p>Select any solution to inspect deliverables, timeline, and starting scope.</p>
+            </div>
+            <div id="featured-list" class="cards-grid" role="region" aria-live="polite">
+                <!-- Dynamically rendered from data/solutions.json -->
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section class="faq" aria-labelledby="faq-heading">
+            <div class="section-header">
+                <h2 id="faq-heading">Frequently Asked Questions</h2>
+                <p>Answers to common questions from business owners evaluating Virtualia Digital Solutions.</p>
+            </div>
+            <div class="faq-list">
+                <article class="faq-item">
+                    <h3>How can my business move away from manual or scattered processes?</h3>
+                    <p>
+                        We start by mapping your current daily tasks, identifying bottlenecks across documents,
+                        messages, and spreadsheets, and implementing a structured digital environment and custom
+                        workflow tailored to your team's pace.
+                    </p>
+                </article>
+                <article class="faq-item">
+                    <h3>What website creation and ongoing maintenance options do you offer?</h3>
+                    <p>
+                        We build responsive, accessible websites from the ground up and offer ongoing maintenance
+                        covering content updates, performance checks, visual polish, and technical reliability.
+                    </p>
+                </article>
+                <article class="faq-item">
+                    <h3>How do I schedule a consultation or reach an advisor?</h3>
+                    <p>
+                        Visit the <a href="contact.html">Contact Us</a> page to submit your project details through
+                        our outreach form or connect using our direct contact channels.
+                    </p>
+                </article>
+                <article class="faq-item">
+                    <h3>Do I need a full system overhaul to start working with Virtualia?</h3>
+                    <p>
+                        No. Many clients start with a focused website launch, a single workflow improvement, or
+                        an initial digital environment review before expanding into broader systems.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Accessible Solution Details Modal -->
+        <dialog id="solution-modal" aria-labelledby="modal-title">
+            <div class="modal-content">
+                <button type="button" id="close-modal" class="modal-close" aria-label="Close modal">✕</button>
+                <p id="modal-category" class="modal-category"></p>
+                <h2 id="modal-title"></h2>
+                <p id="modal-summary"></p>
+                <dl class="modal-specs">
+                    <div>
+                        <dt>Ideal For</dt>
+                        <dd id="modal-ideal"></dd>
+                    </div>
+                    <div>
+                        <dt>Estimated Timeline</dt>
+                        <dd id="modal-timeline"></dd>
+                    </div>
+                    <div>
+                        <dt>Key Deliverables</dt>
+                        <dd id="modal-deliverables"></dd>
+                    </div>
+                </dl>
+                <div class="modal-actions">
+                    <a href="contact.html" class="btn btn-primary">Request This Solution</a>
+                </div>
+            </div>
+        </dialog>
+    </main>
+    <footer>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/christian-flavio-sandoya-suarez-4857b5280" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="https://github.com/christiansandoya" target="_blank" rel="noopener " aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/chrisandoya" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+        </div>
+        <p>©<span id="currentyear"></span> | Christian Sandoya | Peru</p>
+    </footer>
+</body>
+</html>

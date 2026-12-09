@@ -1,0 +1,234 @@
+/* Virtualia Digital Solutions - Services Page Styles */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.catalog-intro {
+    margin-bottom: 1.75rem;
+}
+
+.catalog-toolbar {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--primary);
+    border-radius: var(--radius);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    align-items: center;
+}
+
+.filter-btn {
+    padding: 0.55rem 0.95rem;
+    font-size: 0.85rem;
+}
+
+.catalog-status {
+    margin: 0;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    padding-top: 0.55rem;
+    border-top: 1px solid var(--border-subtle);
+}
+
+.catalog-grid-section {
+    margin-bottom: 2.5rem;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+}
+
+.solution-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--primary);
+    border-radius: var(--radius);
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.9rem;
+    transition: transform var(--transition), border-color var(--transition);
+}
+
+.solution-card:hover,
+.solution-card:focus-within {
+    transform: translateY(-2px);
+    border-top-color: var(--accent);
+}
+
+.solution-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.4rem;
+}
+
+.solution-card p {
+    margin: 0;
+    color: var(--text-muted);
+}
+
+.card-meta {
+    list-style: none;
+    margin: 0.65rem 0 0;
+    padding: 0.7rem 0 0;
+    border-top: 1px solid var(--border-subtle);
+    display: grid;
+    gap: 0.3rem;
+    font-size: 0.9rem;
+    color: var(--text-main);
+}
+
+.card-meta li strong {
+    color: var(--text-main);
+}
+
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: auto;
+    padding-top: 0.35rem;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+    margin: 0;
+    color: var(--text-main);
+}
+
+/* Solution Detail Modal Dialog */
+dialog#solution-modal {
+    width: min(92vw, 580px);
+    max-width: 580px;
+    margin: auto;
+    padding: 0;
+    border: 2px solid var(--primary);
+    border-top: 5px solid var(--accent);
+    border-radius: var(--radius);
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.28);
+}
+
+dialog#solution-modal::backdrop {
+    background-color: rgba(15, 23, 42, 0.65);
+}
+
+.modal-content {
+    padding: 1.4rem;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 0.9rem;
+    right: 0.9rem;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    border: 2px solid var(--text-main);
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.modal-close:hover,
+.modal-close:focus-visible {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--text-main);
+}
+
+.modal-category {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--primary-dark);
+    margin: 0 2.75rem 0.35rem 0;
+}
+
+.modal-specs {
+    margin: 1rem 0;
+    display: grid;
+    gap: 0.75rem;
+}
+
+.modal-specs div {
+    background-color: var(--bg-surface);
+    padding: 0.75rem 0.9rem;
+    border-radius: 8px;
+    border-left: 3px solid var(--primary);
+}
+
+.modal-specs dt {
+    font-family: var(--font-heading);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.modal-specs dd {
+    margin: 0.2rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+}
+
+.modal-actions {
+    margin-top: 1.15rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+@media (min-width: 768px) {
+    .catalog-toolbar {
+        padding: 1.15rem 1.35rem;
+        align-items: center;
+    }
+
+    .filter-group {
+        flex: 1 1 auto;
+    }
+
+    .catalog-status {
+        border-top: none;
+        padding-top: 0;
+        flex-shrink: 0;
+        text-align: right;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.35rem;
+    }
+
+    .solution-card {
+        padding: 1.35rem;
+    }
+}

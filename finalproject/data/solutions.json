@@ -1,0 +1,228 @@
+{
+  "solutions": [
+    {
+      "id": "sol-01",
+      "name": "Digital Workspace Audit & Blueprint",
+      "category": "Digital Environment Consulting",
+      "summary": "Review scattered files, chats, and spreadsheets to design a clear, unified digital workspace map for your team.",
+      "idealFor": "Small businesses outgrowing ad-hoc folders and messaging apps",
+      "timeline": "1–2 weeks",
+      "startingPrice": "From $450",
+      "deliverables": [
+        "Current-state tool and file audit",
+        "Folder and naming taxonomy",
+        "Prioritized rollout roadmap"
+      ]
+    },
+    {
+      "id": "sol-02",
+      "name": "Cloud Drive & Document Governance",
+      "category": "Digital Environment Consulting",
+      "summary": "Organize shared drives, access permissions, and version conventions so teams find documents without duplicates.",
+      "idealFor": "Teams dealing with version conflicts and missing files",
+      "timeline": "1–2 weeks",
+      "startingPrice": "From $500",
+      "deliverables": [
+        "Structured shared drive hierarchy",
+        "Role-based access guidelines",
+        "Standard operating templates"
+      ]
+    },
+    {
+      "id": "sol-03",
+      "name": "Team Communication & Channel Alignment",
+      "category": "Digital Environment Consulting",
+      "summary": "Define clear rules for async updates, meetings, and messaging channels to reduce interruptions and lost context.",
+      "idealFor": "Growing teams experiencing chat overload and missed handoffs",
+      "timeline": "1 week",
+      "startingPrice": "From $380",
+      "deliverables": [
+        "Channel purpose matrix",
+        "Async update cadence guide",
+        "Team onboarding checklist"
+      ]
+    },
+    {
+      "id": "sol-04",
+      "name": "Digital Readiness & Tool Consolidation",
+      "category": "Digital Environment Consulting",
+      "summary": "Identify overlapping subscriptions and manual workarounds to simplify your stack into cohesive, reliable tools.",
+      "idealFor": "Emerging companies paying for redundant or underused software",
+      "timeline": "2 weeks",
+      "startingPrice": "From $550",
+      "deliverables": [
+        "Tool overlap and cost review",
+        "Recommended lean stack",
+        "Migration sequence plan"
+      ]
+    },
+    {
+      "id": "sol-05",
+      "name": "Staff Digital Onboarding Playbook",
+      "category": "Digital Environment Consulting",
+      "summary": "Create a repeatable setup and training guide so new hires get productive in your digital environment quickly.",
+      "idealFor": "Businesses hiring new staff or scaling remote/hybrid operations",
+      "timeline": "1–2 weeks",
+      "startingPrice": "From $420",
+      "deliverables": [
+        "Day-one account and tool checklist",
+        "Step-by-step workflow guides",
+        "Quick-reference team handbook"
+      ]
+    },
+    {
+      "id": "sol-06",
+      "name": "Client Intake & Inquiry Tracking System",
+      "category": "Custom Workflow Systems",
+      "summary": "Replace manual notes and scattered replies with a structured pipeline from first inquiry to project handoff.",
+      "idealFor": "Service providers and consultancies tracking incoming leads",
+      "timeline": "2–3 weeks",
+      "startingPrice": "From $750",
+      "deliverables": [
+        "Standardized intake form structure",
+        "Stage-by-stage tracking board",
+        "Follow-up status rules"
+      ]
+    },
+    {
+      "id": "sol-07",
+      "name": "Operations & Task Handoff Workflow",
+      "category": "Custom Workflow Systems",
+      "summary": "Map recurring operational steps with clear owners, statuses, and checkpoints so daily execution stays predictable.",
+      "idealFor": "Teams coordinating multi-step internal deliverables",
+      "timeline": "2–3 weeks",
+      "startingPrice": "From $800",
+      "deliverables": [
+        "End-to-end process diagram",
+        "Task status and owner rules",
+        "Weekly progress view"
+      ]
+    },
+    {
+      "id": "sol-08",
+      "name": "Inventory & Resource Tracker Setup",
+      "category": "Custom Workflow Systems",
+      "summary": "Build clean tracking sheets and structured logs for stock, equipment, or billable resources with clear audit trails.",
+      "idealFor": "Businesses managing physical stock, assets, or project hours",
+      "timeline": "2 weeks",
+      "startingPrice": "From $680",
+      "deliverables": [
+        "Validated tracking structure",
+        "Automated summary formulas",
+        "Data entry guardrails"
+      ]
+    },
+    {
+      "id": "sol-09",
+      "name": "Quote, Proposal & Billing Tracker",
+      "category": "Custom Workflow Systems",
+      "summary": "Connect client proposals, approval stages, and invoicing milestones in one organized operational register.",
+      "idealFor": "Agencies and small firms managing quotes and payment follow-ups",
+      "timeline": "2 weeks",
+      "startingPrice": "From $700",
+      "deliverables": [
+        "Proposal-to-invoice log",
+        "Status and due-date indicators",
+        "Monthly summary overview"
+      ]
+    },
+    {
+      "id": "sol-10",
+      "name": "Custom Internal Web Tool / Portal",
+      "category": "Custom Workflow Systems",
+      "summary": "Develop lightweight internal web interfaces tailored to your specific business rules, forms, and data views.",
+      "idealFor": "Companies needing browser-based tools beyond basic spreadsheets",
+      "timeline": "3–5 weeks",
+      "startingPrice": "From $1,200",
+      "deliverables": [
+        "Custom responsive web interface",
+        "Structured data handling logic",
+        "User guide and handoff notes"
+      ]
+    },
+    {
+      "id": "sol-11",
+      "name": "Responsive Business Landing Website",
+      "category": "Website Creation & Maintenance",
+      "summary": "Design and build a fast, mobile-first multi-section website that clearly presents your value proposition and contact path.",
+      "idealFor": "New or growing businesses launching their primary web presence",
+      "timeline": "2–3 weeks",
+      "startingPrice": "From $850",
+      "deliverables": [
+        "Mobile-first responsive layout",
+        "Semantic HTML and clean CSS",
+        "Contact and inquiry integration"
+      ]
+    },
+    {
+      "id": "sol-12",
+      "name": "Multi-Page Service & Catalog Site",
+      "category": "Website Creation & Maintenance",
+      "summary": "Structure dedicated pages, interactive details, and organized service listings for businesses with broader offerings.",
+      "idealFor": "Companies showcasing multiple services, tiers, or solutions",
+      "timeline": "3–4 weeks",
+      "startingPrice": "From $1,150",
+      "deliverables": [
+        "Multi-page navigation architecture",
+        "Dynamic or filterable catalog views",
+        "Accessible modal or detail drawers"
+      ]
+    },
+    {
+      "id": "sol-13",
+      "name": "Website Redesign & UX Modernization",
+      "category": "Website Creation & Maintenance",
+      "summary": "Refresh dated layouts, visual hierarchy, and mobile usability while preserving your core brand identity and content.",
+      "idealFor": "Businesses with an existing site that feels outdated or hard to use",
+      "timeline": "2–4 weeks",
+      "startingPrice": "From $950",
+      "deliverables": [
+        "UX and visual hierarchy refresh",
+        "Responsive layout across viewports",
+        "Before-and-after polish review"
+      ]
+    },
+    {
+      "id": "sol-14",
+      "name": "Performance, SEO & Accessibility Tune-Up",
+      "category": "Website Creation & Maintenance",
+      "summary": "Optimize page weight, image sizing, color contrast, metadata, and semantic structure for faster, cleaner delivery.",
+      "idealFor": "Sites aiming for strong Lighthouse scores, contrast, and load speed",
+      "timeline": "1–2 weeks",
+      "startingPrice": "From $480",
+      "deliverables": [
+        "Image and asset weight optimization",
+        "Contrast and semantic HTML fixes",
+        "Meta tags and Open Graph check"
+      ]
+    },
+    {
+      "id": "sol-15",
+      "name": "Monthly Website Care & Content Plan",
+      "category": "Website Creation & Maintenance",
+      "summary": "Keep your website accurate, updated, and dependable with ongoing content edits, link checks, and routine maintenance.",
+      "idealFor": "Business owners who want ongoing site upkeep without doing it themselves",
+      "timeline": "Monthly retainer",
+      "startingPrice": "From $220 / mo",
+      "deliverables": [
+        "Scheduled content and copy updates",
+        "Broken link and layout checks",
+        "Monthly health summary"
+      ]
+    },
+    {
+      "id": "sol-16",
+      "name": "Post-Launch Support & Growth Retainer",
+      "category": "Website Creation & Maintenance",
+      "summary": "Combine continuous website refinements with iterative workflow or digital environment improvements as your company grows.",
+      "idealFor": "Ongoing clients scaling operations and web features over time",
+      "timeline": "Monthly retainer",
+      "startingPrice": "From $350 / mo",
+      "deliverables": [
+        "Priority monthly improvement backlog",
+        "Iterative UI and workflow refinements",
+        "Direct advisor check-in"
+      ]
+    }
+  ]
+}

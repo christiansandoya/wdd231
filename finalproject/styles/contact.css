@@ -1,0 +1,135 @@
+/* Virtualia Digital Solutions - Contact & Confirmation Styles */
+
+.contact-hero {
+    margin-bottom: 1.5rem;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.contact-form,
+.contact-channels,
+.confirmation-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--primary);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.form-field label {
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 0.7rem 0.85rem;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--text-main);
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(20, 153, 160, 0.22);
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 0.5rem;
+}
+
+.contact-channels {
+    border-top-color: var(--accent);
+    align-self: start;
+}
+
+.contact-channels h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.45rem;
+}
+
+.contact-channels p {
+    margin: 0 0 0.85rem;
+    color: var(--text-muted);
+}
+
+.channel-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.65rem;
+    font-size: 0.92rem;
+}
+
+.submitted-list {
+    margin: 1.25rem 0;
+    display: grid;
+    gap: 0.75rem;
+}
+
+.submitted-list div {
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-subtle);
+    border-left: 3px solid var(--primary);
+    border-radius: 8px;
+    padding: 0.8rem 0.95rem;
+}
+
+.submitted-list dt {
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--primary-dark);
+}
+
+.submitted-list dd {
+    margin: 0.25rem 0 0;
+    color: var(--text-main);
+    word-break: break-word;
+}
+
+.confirmation-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+@media (min-width: 768px) {
+    .contact-layout {
+        grid-template-columns: 1.35fr 0.65fr;
+        gap: 1.75rem;
+        align-items: start;
+    }
+
+    .contact-form,
+    .contact-channels,
+    .confirmation-card {
+        padding: 1.6rem;
+    }
+}
