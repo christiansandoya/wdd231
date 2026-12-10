@@ -280,63 +280,10 @@ footer p {
     color: #e2e8f0;
 }
 
-/* Shared accessible solution detail modal */
-dialog#solution-modal {
-    width: min(92vw, 580px);
-    max-width: 580px;
-    margin: auto;
-    padding: 0;
-    border: 2px solid var(--primary);
-    border-top: 5px solid var(--accent);
-    border-radius: var(--radius);
-    background-color: var(--bg-page);
-    color: var(--text-main);
-    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.28);
+footer a {
+    color: var(--accent);
+    text-decoration: none;
 }
-
-dialog#solution-modal::backdrop {
-    background-color: rgba(15, 23, 42, 0.65);
-}
-
-.dialog-panel { padding: 1.4rem; position: relative; }
-.dialog-dismiss {
-    position: absolute;
-    top: 0.9rem;
-    right: 0.9rem;
-    width: 38px;
-    height: 38px;
-    border-radius: 8px;
-    border: 2px solid var(--text-main);
-    background-color: var(--bg-surface);
-    color: var(--text-main);
-    font-weight: 700;
-    cursor: pointer;
-}
-.dialog-dismiss:hover,
-.dialog-dismiss:focus-visible { background-color: var(--accent); border-color: var(--accent); }
-.dialog-category {
-    font-size: 0.8rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--primary-dark);
-    margin: 0 2.75rem 0.35rem 0;
-}
-.dialog-specifications { margin: 1rem 0; display: grid; gap: 0.75rem; }
-.dialog-specifications div {
-    background-color: var(--bg-surface);
-    padding: 0.75rem 0.9rem;
-    border-radius: 8px;
-    border-left: 3px solid var(--primary);
-}
-.dialog-specifications dt {
-    font-family: var(--font-heading);
-    font-size: 0.82rem;
-    font-weight: 700;
-    color: var(--text-main);
-}
-.dialog-specifications dd { margin: 0.2rem 0 0; color: var(--text-muted); font-size: 0.92rem; }
-.dialog-actions { margin-top: 1.15rem; display: flex; justify-content: flex-end; }
 
 @media (min-width: 768px) {
     header {
